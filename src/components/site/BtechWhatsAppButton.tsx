@@ -21,7 +21,7 @@ export function BtechWhatsAppButton({ language }: Props) {
       ? "Bonjour BTech Consulting, je souhaite échanger avec votre équipe au sujet de mon besoin."
       : "Hello BTech Consulting, I would like to discuss my requirements with your team.";
 
-  const url = `https://wa.me/212702074045?text=${encodeURIComponent(message)}`;
+  const url = `https://wa.me/212663618863?text=${encodeURIComponent(message)}`;
 
   return (
     <a
